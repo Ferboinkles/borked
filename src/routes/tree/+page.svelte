@@ -17,5 +17,5 @@
 </button>
 <button class="text-8xl text-fuchsia-600 text-center">Total:{mrrp+meep+moop}</button>
 {#if mrrp+meep+moop===548}
-<button class="m-20 text-8xl text-fuchsia-600 text-center" onclick={goto("/four")}>Go back to Level 1</button>
+<button class="m-20 text-8xl text-fuchsia-600 text-center" onclick={goto("/quatre")}>Go back to Level 1</button>
 {/if}

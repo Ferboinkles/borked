@@ -1,7 +1,7 @@
 <script>
 	import { goto } from '$app/navigation';
 	let heehee = $state(1);
-	$effect(()=>{if (heehee === 149){goto("/three")}});
+	$effect(()=>{if (heehee === 149){goto("/tree")}});
 </script>
 <p class="text-center text-5xl text-red-600 animate-ping">99.99% of the way there!</p>
 <p class="text-center text-5xl text-red-600 ">Find the correct button from 1-250!</p>
